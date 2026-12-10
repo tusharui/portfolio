@@ -29,6 +29,7 @@ import {
   Workflow,
 } from "lucide-react";
 import {
+  SiApacheairflow,
   SiClerk,
   SiDocker,
   SiFastapi,
@@ -90,8 +91,12 @@ const skills: Skill[] = [
   { name: "LLM Gateways", category: "ai", color: "#628BA8", icon: Network },
   { name: "Retrieval Evaluation", category: "ai", color: "#777783", icon: Gauge },
   { name: "Embeddings", category: "ai", color: "#A9C3D6", icon: Boxes },
+  { name: "SQL", category: "backend", color: "#336791", icon: Database },
   { name: "PostgreSQL", category: "backend", color: "#4169E1", icon: SiPostgresql },
   { name: "DynamoDB", category: "backend", color: "#4053D6", icon: Database },
+  { name: "Airflow", category: "backend", color: "#017CEE", icon: SiApacheairflow },
+  { name: "dbt", category: "backend", color: "#FF694B", icon: Layers3 },
+  { name: "Data Modelling", category: "backend", color: "#628BA8", icon: Boxes },
 
   { name: "React", category: "frontend", color: "#61DAFB", icon: SiReact },
   { name: "Next.js", category: "frontend", color: "#FFFFFF", icon: SiNextdotjs },

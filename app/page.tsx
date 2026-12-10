@@ -286,6 +286,14 @@ export default async function Home() {
               stats="432 visitors · 742 page views"
               tags={["Next.js", "Prisma", "Neon", "Clerk", "Stripe"]}
             />
+            <ProjectCard
+              title="Automated Pipeline"
+              description="End-to-end weather data pipeline orchestrated with Airflow, idempotent PostgreSQL ingestion, dbt transformations, and Superset dashboards"
+              github="https://github.com/tusharui/automated_pipeline"
+              image="/projects/automated-pipeline.png"
+              dates="2026"
+              tags={["Python", "Airflow", "dbt", "PostgreSQL", "Docker", "Superset"]}
+            />
           </div>
         </div>
       </section>

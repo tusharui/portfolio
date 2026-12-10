@@ -6,7 +6,7 @@ import { Globe } from "lucide-react";
 
 type ProjectCardProps = {
   title: string;
-  live: string;
+  live?: string;
   github: string;
   description: string;
   dates?: string;
@@ -88,16 +88,18 @@ export function ProjectCard({
             >
               <SiGithub aria-hidden="true" className="size-[16px]" />
             </a>
-            <a
-              href={live}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Live demo of ${title}`}
-              title="Live demo"
-              className="transition-all duration-200 hover:-translate-y-0.5 hover:text-foreground"
-            >
-              <Globe className="size-[18px]" />
-            </a>
+            {live && (
+              <a
+                href={live}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Live demo of ${title}`}
+                title="Live demo"
+                className="transition-all duration-200 hover:-translate-y-0.5 hover:text-foreground"
+              >
+                <Globe className="size-[18px]" />
+              </a>
+            )}
           </div>
         </div>
 
