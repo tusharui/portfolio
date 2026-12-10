@@ -1,6 +1,5 @@
 "use client";
 
-import { FlickeringGrid } from "@/components/ui/flickering-grid";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 export function Header() {

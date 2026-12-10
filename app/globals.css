@@ -49,72 +49,95 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
+  /* Light — Rose × Arctic */
   --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+
+  --background: #ffffff;
+  --foreground: #252630;
+
+  --card: #ffffff;
+  --card-foreground: #252630;
+
+  --popover: #ffffff;
+  --popover-foreground: #252630;
+
+  --primary: #628ba8;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f1f4f6;
+  --secondary-foreground: #343b46;
+
+  --muted: #f5f5f7;
+  --muted-foreground: #777783;
+
+  --accent: #b77d91;
+  --accent-foreground: #ffffff;
+
+  --destructive: oklch(0.577 0.245 27.325);
+
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #628ba8;
+
+  --chart-1: #628ba8;
+  --chart-2: #b77d91;
+  --chart-3: #829dab;
+  --chart-4: #c5a6b2;
+  --chart-5: #8c91a8;
+
+  --sidebar: #f5f3f6;
+  --sidebar-foreground: #252630;
+  --sidebar-primary: #628ba8;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ede3e9;
+  --sidebar-accent-foreground: #343b46;
+  --sidebar-border: #dcdde4;
+  --sidebar-ring: #628ba8;
 }
 
 .dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
+  /* Obsidian — Editorial */
+  --background: #090909;
+  --foreground: #ededed;
+
+  --card: #101010;
+  --card-foreground: #ededed;
+
+  --popover: #141414;
+  --popover-foreground: #ededed;
+
+  --primary: #ededed;
+  --primary-foreground: #090909;
+
+  --secondary: #1a1a1a;
+  --secondary-foreground: #dcdcdc;
+
+  --muted: #171717;
+  --muted-foreground: #929292;
+
+  --accent: #252525;
+  --accent-foreground: #f0f0f0;
+
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+
+  --border: #262626;
+  --input: #262626;
+  --ring: #a3a3a3;
+
+  --chart-1: #ededed;
+  --chart-2: #a3a3a3;
+  --chart-3: #737373;
+  --chart-4: #525252;
+  --chart-5: #d4d4d4;
+
+  --sidebar: #0d0d0d;
+  --sidebar-foreground: #ededed;
+  --sidebar-primary: #ededed;
+  --sidebar-primary-foreground: #090909;
+  --sidebar-accent: #1a1a1a;
+  --sidebar-accent-foreground: #dcdcdc;
+  --sidebar-border: #262626;
+  --sidebar-ring: #a3a3a3;
 }
 
 @layer base {
@@ -126,5 +149,112 @@
   }
   html {
     @apply font-sans;
+  }
+}
+
+/* CSS-only reveal animations — no JS needed, content stays visible without it */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-title-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .fade-up {
+    opacity: 0;
+    animation: fade-up 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    animation-delay: var(--fade-delay, 0s);
+  }
+
+  .hero-title {
+    opacity: 0;
+    animation: hero-title-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-up,
+  .hero-title {
+    opacity: 1;
+    animation: none;
+  }
+}
+
+.hero-underline-path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+.hero-underline-tip {
+  stroke-dasharray: 0.06 0.94;
+  stroke-dashoffset: 0;
+  opacity: 0;
+}
+
+.hero-underline--start .hero-underline-path {
+  animation: hero-underline-draw 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-underline--start .hero-underline-path--left {
+  animation-delay: 90ms;
+}
+
+.hero-underline--start .hero-underline-tip {
+  animation: hero-underline-tip 700ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero-underline--start .hero-underline-tip--left {
+  animation-delay: 90ms;
+}
+
+@keyframes hero-underline-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes hero-underline-tip {
+  0% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -1;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-underline-path {
+    animation: none !important;
+    stroke-dashoffset: 0;
+  }
+
+  .hero-underline-tip {
+    display: none;
   }
 }
