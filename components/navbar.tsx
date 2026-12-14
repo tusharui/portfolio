@@ -1,6 +1,6 @@
 "use client";
 
-import { BriefcaseBusiness, CalendarDays, FolderGit2, Mail, User } from "lucide-react";
+import { BriefcaseBusiness, CalendarDays, FolderGit2, Mail, Phone, User } from "lucide-react";
 import { SiGithub, SiX } from "@icons-pack/react-simple-icons";
 import { Dock, DockIcon } from "@/components/ui/dock";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -78,6 +78,17 @@ export function Navbar() {
         >
           <DockIcon className={iconClass}>
             <Mail className="size-[18px]" />
+          </DockIcon>
+        </a>
+        <a
+          href="https://cal.com/tushar-chauhan-flqzfv/30min"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Book a call"
+          title="Book a call"
+        >
+          <DockIcon className={iconClass}>
+            <Phone className="size-[18px]" />
           </DockIcon>
         </a>
 

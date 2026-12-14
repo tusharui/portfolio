@@ -112,6 +112,15 @@ export default async function Home() {
                 >
                   Email
                 </a>
+                <span>·</span>
+                <a
+                  href="https://cal.com/tushar-chauhan-flqzfv/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-foreground"
+                >
+                  Book a call
+                </a>
               </div>
             </div>
             <div className="fade-up order-1 flex flex-col items-center gap-3 md:order-2" style={fade("0.04s")}>
@@ -298,34 +307,40 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="contact" className="flex flex-col gap-y-4 border-t border-border pt-8">
-        <h2 className="text-xl font-bold">Let&apos;s talk</h2>
-        <p className="text-sm leading-7 text-muted-foreground sm:text-base">
-          Open to work and collaborations. Reach out and I&apos;ll get back to you.
-        </p>
-        <div className="flex flex-wrap gap-3">
+      <section id="contact" className="flex flex-col gap-y-5 border-t border-border pt-10">
+        <div className="flex flex-col gap-y-2">
+          <h2 className="text-2xl font-semibold tracking-tight text-foreground md:text-3xl">
+            Lets work together
+          </h2>
+        </div>
+        <div className="flex max-w-xl flex-col gap-3 text-sm leading-7 text-muted-foreground sm:text-base">
+          <p>
+            If you like my work and think I could help build your product lets talk
+          </p>
+          <p>
+            Book a quick call with me to discuss your requirements your ideas and what
+            youre looking to build We can figure out the next steps together
+          </p>
+          <p className="font-medium text-foreground">Lets build something meaningful</p>
+        </div>
+        <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-3">
           <a
-            href="mailto:workwithtushar81@gmail.com"
-            className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-accent"
-          >
-            Say hello
-          </a>
-          <a
-            href="https://www.linkedin.com/in/tushar-chauhan-3796902a6/"
+            href="https://cal.com/tushar-chauhan-flqzfv/30min"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-muted"
+            className="inline-flex items-center rounded-lg bg-primary px-4 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-accent"
           >
-            LinkedIn
+            Book a call with Tushar
           </a>
-          <a
-            href="https://x.com/tusharuii"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-lg border border-border px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-muted"
-          >
-            X / Twitter
-          </a>
+          <p className="text-sm text-muted-foreground">
+            Or reach me directly at{" "}
+            <a
+              href="mailto:workwithtushar81@gmail.com"
+              className="font-medium text-foreground underline underline-offset-4"
+            >
+              workwithtushar81@gmail.com
+            </a>
+          </p>
         </div>
       </section>
     </main>
